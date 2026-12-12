@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sri-vaishnavi-school.pages.dev/sitemap.xml
